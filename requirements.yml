@@ -1,0 +1,22 @@
+# Recreate the notebook kernel:
+#   conda env create -f requirements.yml
+#   conda activate data512-scpp
+#   python -m ipykernel install --user --name data512-scpp
+name: data512-scpp
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - ipykernel
+  - numpy=1.26.4
+  - pandas=3.0.6
+  - plotly=7.2.0
+  - polars=1.36.1
+  - pyproj=3.7.2
+  - requests=2.32.3
+  - scipy=1.17.1
+  - shapely=2.1.2
+  - statsmodels=0.15.0
+  - pip
+  - pip:
+      - nflreadpy==0.1.5
